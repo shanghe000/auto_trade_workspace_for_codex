@@ -438,3 +438,7 @@ OKX 公共接口
 - OKX Agent Trade Kit 接入说明：`docs/okx-agent-kit-integration.md`
 - `cc-connect + 飞书` 接入：`docs/cc-connect-integration.md`
 - 渐进式上线计划：`docs/rollout-plan.md`
+
+## 许可证
+
+本仓库的原创代码和文档采用 [MITNC-1.0](LICENSE)。[项目封面](docs/images/LICENSE.artwork) 同样采用该许可。第三方工具、外部服务及其数据适用各自的条款。
